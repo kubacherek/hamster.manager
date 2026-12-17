@@ -55,4 +55,3 @@ python chomik_app.py db-search "faktura" --ext pdf
 ```bash
 python -m unittest discover -s tests -v
 ```
-
